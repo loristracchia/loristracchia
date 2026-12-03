@@ -1,16 +1,17 @@
-## Hi there 👋
+## Prospective Specialization
 
-<!--
-**loristracchia/loristracchia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Systems & Hardware–Software Co-design**
 
-Here are some ideas to get you started:
+Interested in the design, optimization and control of
+intelligent computing systems, bridging artificial
+intelligence, computer architecture and mathematical
+optimization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI Hardware & Neural Network Accelerators
+- Hardware–Software Co-design for AI
+- Advanced Computer Architecture
+- FPGA & ASIC Design
+- Hardware-Aware Machine Learning
+- Energy-Efficient AI Computing
+- Mathematical & System-Level Optimization
+- Control Theory & Learning-Based Control
