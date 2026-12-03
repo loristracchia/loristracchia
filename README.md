@@ -86,7 +86,7 @@ and high-performance computing systems.
 
 ## Contact
 
-Available via GitHub.
+[LinkedIn](https://www.linkedin.com/in/loris-tracchia/)
 
 ---
 
